@@ -1,21 +1,43 @@
 ![Mohamed Ashiq — Electronics and Instrumentation](./signals.svg)
 
-I’m **Ashiq** (he/him), an Electronics and Instrumentation Engineering student. I’m learning full-stack development so I can build web dashboards for live sensor data.
+# Hi, I’m Mohamed Ashiq 👋
 
-I’m interested in **classroom automation**. If a motion sensor detects no movement for ten minutes, how can the controller tell an empty classroom from a room full of students taking an exam?
+I study **Electronics and Instrumentation Engineering**. I enjoy connecting sensors to software, and I’m learning full-stack development to build dashboards for live measurements.
 
-### What I work with
+[LinkedIn](https://www.linkedin.com/in/mohamed-ashiq-39bb30250) · [Email me](mailto:mohamedashiq016@gmail.com) · [Repositories](https://github.com/mohdashiq04?tab=repositories) · he/him
 
-- **Electronics** · Arduino, C and C++
-- **Programming** · Python for problem solving and data processing
-- **Web** · HTML, CSS and JavaScript
+## Classroom automation concept
 
-### A Python exercise
+How can a lighting controller tell an empty classroom from a quiet exam hall? I’m exploring ways to keep the lights on when students are sitting still. One idea is to check a second signal, such as a doorway count, before switching the lights off.
 
-[**Row and column maxima**](https://github.com/mohdashiq04/MAGAMZINE/blob/main/README.md?plain=1) · My program finds the largest number in each row and averages those numbers. It then repeats the process for the columns.
+## Python code sample
+
+[**Row and column maxima**](https://github.com/mohdashiq04/MAGAMZINE/blob/main/README.md?plain=1)
+
+My program finds the largest number in each row of a matrix and averages those numbers. It then repeats the calculation for the columns.
 
 <details>
-<summary>See a worked example with a 2 × 3 matrix</summary>
+<summary>View the Python code</summary>
+
+```python
+def calculate_averages(matrix, R, C):
+    max_in_rows = [max(row) for row in matrix]
+    average_max_in_rows = sum(max_in_rows) / R
+    max_in_columns = [max(matrix[i][j] for i in range(R)) for j in range(C)]
+    average_max_in_columns = sum(max_in_columns) / C
+    return average_max_in_rows, average_max_in_columns
+
+R, C = map(int, input().split())
+matrix = [list(map(int, input().split())) for _ in range(R)]
+average_max_in_rows, average_max_in_columns = calculate_averages(matrix, R, C)
+print(f"{average_max_in_rows:.2f}")
+print(f"{average_max_in_columns:.2f}")
+```
+
+</details>
+
+<details>
+<summary>Check the input and output for a 2 × 3 matrix</summary>
 
 ```text
 2 3
@@ -32,8 +54,12 @@ The first line gives the dimensions. The row maxima are 8 and 6, while the colum
 
 </details>
 
----
+## Tools I use
 
-I’d love to collaborate on **Arduino projects, sensor dashboards or automation tools**.
+| Area | Tools and languages |
+| --- | --- |
+| Electronics | Arduino, C, C++ |
+| Data processing | Python |
+| Web development | HTML, CSS, JavaScript |
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-ashiq-39bb30250) · [Email me](mailto:mohamedashiq016@gmail.com)
+I’m open to collaborating on Arduino projects, sensor dashboards and automation tools.
