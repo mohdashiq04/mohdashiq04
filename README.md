@@ -1,6 +1,8 @@
 ![Mohamed Ashiq S · Instrumentation Engineer · Tank level control](./tank-level.svg)
 
-I’m a B.E. student in **Electronics and Instrumentation Engineering** at **Sri Sairam Engineering College**. I’m interested in how field instruments measure a process and how those measurements guide pumps, valves, and alarms.
+**Instrumentation Engineer in training** · B.E. Electronics and Instrumentation Engineering · Sri Sairam Engineering College
+
+I’m interested in the path from a field measurement to a control decision. My projects explore how a level signal can open a valve, start a pump, or trigger an alarm.
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-ashiq-39bb30250) · [Email](mailto:mohamedashiq016@gmail.com)
 
