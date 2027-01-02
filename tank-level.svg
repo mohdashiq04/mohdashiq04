@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamed Ashiq S | Instrumentation Engineer</title>
+  <desc id="desc">Tank TK-101 with an inlet valve, a discharge pump and two level switches at 80 and 20 percent. The tank is half full.</desc>
+  <defs>
+    <linearGradient id="navy" x2="1" y2="0.25">
+      <stop stop-color="#071d30"/><stop offset="1" stop-color="#0b3543"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26V0H26" fill="none" stroke="#76d5cb" stroke-opacity=".11" stroke-width="1.3"/>
+    </pattern>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#35cbbc" stop-opacity=".46"/><stop offset="1" stop-color="#18a7b7" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="308" rx="22" fill="url(#navy)"/>
+  <rect x="620" y="4" width="576" height="300" rx="20" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <path d="M50 64H76L85 46L98 78L109 57L118 64H146" fill="none" stroke="#60e4cc" stroke-linejoin="round" stroke-width="4"/>
+    <text x="48" y="149" fill="#f5fbff" font-size="61" font-weight="700" letter-spacing="-1.9">Mohamed Ashiq S</text>
+    <text x="50" y="206" fill="#7bead5" font-weight="600" font-size="38">Instrumentation Engineer</text>
+    <text x="52" y="261" font-size="19" fill="#c4dbe6" letter-spacing="2.3">PROCESS CONTROL  /  AUTOMATION</text>
+  </g>
+  <g fill="none" stroke="#bde7ec" stroke-width="3" stroke-linejoin="round">
+    <path d="M651 65H695M735 65H846V89"/>
+    <path d="M695 51L735 79V51L695 79Z" fill="#103f4b" stroke="#70e5d0"/>
+    <path d="M715 65V39M700 39H730Q715 17 700 39Z" stroke="#70e5d0"/>
+    <path d="M758 58L771 65L758 72" stroke="#70e5d0"/>
+    <path d="M782 89H952V249Q952 260 940 260H794Q782 260 782 249Z" fill="#0b2b3c"/>
+    <path d="M784 174H950V249Q950 258 940 258H794Q784 258 784 249Z" fill="url(#water)" stroke="none"/>
+    <path d="M784 174H950" stroke="#64e2d0"/>
+    <path d="M782 123H952M782 225H952" stroke="#8dd2da" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="7 7"/>
+    <path d="M952 123H996M952 225H996" stroke-width="2.5"/>
+    <circle cx="1023" cy="123" r="27" fill="#0a3042" stroke="#f7c26e"/>
+    <circle cx="1023" cy="225" r="27" fill="#0a3042" stroke="#f7c26e"/>
+    <path d="M782 236H739M684 236H640M661 229L648 236L661 243"/>
+    <circle cx="711" cy="236" r="27" fill="#0b3444"/>
+    <path d="M686 236L723 213V259Z" fill="#72e2d1" stroke="none"/>
+    <path d="M686 265H736"/>
+  </g>
+  <g font-family="Consolas, monospace" fill="#d7f1f3" text-anchor="middle">
+    <text x="867" y="158" font-size="22" font-weight="600">TK-101</text>
+    <text x="711" y="197" font-size="19">P-101</text>
+    <g fill="#ffce83" font-weight="600" font-size="20">
+      <text x="1023" y="130">LSH</text><text x="1023" y="232">LSL</text>
+    </g>
+    <text x="1101" y="132" font-size="26">80%</text>
+    <text x="1101" y="234" font-size="26">20%</text>
+  </g>
+</svg>
